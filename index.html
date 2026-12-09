@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magic Forest Stories</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eff8e9;
+  color: #285438;
+}
+
+header {
+  background: #205c3b;
+  color: white;
+  text-align: center;
+  padding: 35px 10px;
+}
+
+header h1 { font-size: 34px; }
+
+nav {
+  background: #34784c;
+  padding: 16px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 12px;
+  font-weight: bold;
+}
+
+button {
+  background: #f5cb68;
+  border: 0;
+  border-radius: 20px;
+  padding: 11px 18px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.languages {
+  text-align: right;
+  padding: 12px;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 15px;
+  background: #d9efc9;
+}
+
+.hero h2 { font-size: 30px; }
+
+section {
+  padding: 35px 15px;
+  text-align: center;
+}
+
+.characters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  width: 240px;
+  padding: 15px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px #0002;
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  border-radius: 15px;
+  background: #f5f5ed;
+}
+
+.card h3 { color: #28633d; }
+
+.social a {
+  display: inline-block;
+  background: #28633d;
+  color: white;
+  padding: 12px 20px;
+  margin: 8px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+footer {
+  background: #205c3b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width:600px) {
+  header h1 { font-size: 25px; }
+  nav a { display: inline-block; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌳 Magic Forest Stories 🐰</h1>
+<p id="subtitle">Bolalar uchun sehrli ertaklar olami!</p>
+</header>
+
+<div class="languages">
+<button onclick="changeLang('uz')">O‘zbekcha</button>
+<button onclick="changeLang('en')">English</button>
+</div>
+
+<nav>
+<a href="#home" id="n1">Bosh sahifa</a>
+<a href="#stories" id="n2">Ertaklar</a>
+<a href="#heroes" id="n3">Qahramonlar</a>
+<a href="#contact" id="n4">Aloqa</a>
+</nav>
+
+<div class="hero" id="home">
+<h2 id="welcome">Sehrli o‘rmonga xush kelibsiz!</h2>
+<p id="intro">Bu yerda sizni quvnoq qahramonlar va ajoyib sarguzashtlar kutmoqda!</p>
+</div>
+
+<section id="stories">
+<h2 id="stitle">📚 Bizning ertaklarimiz</h2>
+<p id="storytext">Har bir ertakda bir yaxshilik bor!</p>
+</section>
+
+<section id="heroes">
+<h2 id="htitle">🌟 Bizning qahramonlarimiz</h2>
+
+<div class="characters">
+
+<div class="card">
+<img src="quyoncha.jpg" alt="Quyoncha">
+<h3 id="rabbit">Quyoncha</h3>
+<p id="rtext">Mehribon va quvnoq.</p>
+</div>
+
+<div class="card">
+<img src="olmaxon.jpg" alt="Olmaxon">
+<h3 id="squirrel">Olmaxon</h3>
+<p id="stext">Chaqqon va aqlli.</p>
+</div>
+
+<div class="card">
+<img src="tipratikan.jpg" alt="Tipratikan">
+<h3 id="hedgehog">Tipratikan</h3>
+<p id="htext">Samimiy va yordamchi.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 id="ctitle">Bizni kuzatib boring!</h2>
+<div class="social">
+<a href="https://youtube.com/" target="_blank">YouTube</a>
+<a href="https://instagram.com/" target="_blank">Instagram</a>
+<a href="https://tiktok.com/" target="_blank">TikTok</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Magic Forest Stories</p>
+<p id="foot">Sehrli ertaklar olami! ❤️</p>
+</footer>
+
+<script>
+const words = {
+uz: {
+subtitle:"Bolalar uchun sehrli ertaklar olami!",
+n1:"Bosh sahifa", n2:"Ertaklar",
+n3:"Qahramonlar", n4:"Aloqa",
+welcome:"Sehrli o‘rmonga xush kelibsiz!",
+intro:"Bu yerda sizni quvnoq qahramonlar va ajoyib sarguzashtlar kutmoqda!",
+stitle:"📚 Bizning ertaklarimiz",
+storytext:"Har bir ertakda bir yaxshilik bor!",
+htitle:"🌟 Bizning qahramonlarimiz",
+rabbit:"Quyoncha", rtext:"Mehribon va quvnoq.",
+squirrel:"Olmaxon", stext:"Chaqqon va aqlli.",
+hedgehog:"Tipratikan", htext:"Samimiy va yordamchi.",
+ctitle:"Bizni kuzatib boring!",
+foot:"Sehrli ertaklar olami! ❤️"
+},
+en: {
+subtitle:"A magical world of stories for children!",
+n1:"Home", n2:"Stories",
+n3:"Characters", n4:"Contact",
+welcome:"Welcome to the Magic Forest!",
+intro:"Happy characters and wonderful adventures are waiting for you!",
+stitle:"📚 Our Stories",
+storytext:"There is kindness in every story!",
+htitle:"🌟 Our Characters",
+rabbit:"Little Rabbit", rtext:"Kind and cheerful.",
+squirrel:"Squirrel", stext:"Quick and clever.",
+hedgehog:"Hedgehog", htext:"Friendly and helpful.",
+ctitle:"Follow us!",
+foot:"A magical world of stories! ❤️"
+}
+};
+
+function changeLang(lang) {
+  for (const id in words[lang]) {
+    document.getElementById(id).textContent = words[lang][id];
+  }
+  document.documentElement.lang = lang;
+}
+</script>
+
+</body>
+</html>
